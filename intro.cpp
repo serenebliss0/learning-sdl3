@@ -2,6 +2,11 @@
 #include <SDL3/SDL_main.h>
 #include <iostream>
 
+//A few constants here and there
+
+const int WINDOW_WIDTH = 800;
+const int WINDOW_HEIGHT = 600;
+
 //pointer to like an array of strings i guess 
 //char**
 int main(int argc, char* argv[]){
@@ -12,7 +17,7 @@ int main(int argc, char* argv[]){
         return -1;
     }
 
-    SDL_Window* window = SDL_CreateWindow("Welcome!", 800, 600, 0);
+    SDL_Window* window = SDL_CreateWindow("Welcome!", WINDOW_WIDTH, WINDOW_HEIGHT, 0);
 
     if(!window){
         std::cout << "Window Creation failed" << SDL_GetError() << '\n';
